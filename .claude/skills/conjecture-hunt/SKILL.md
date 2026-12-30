@@ -61,7 +61,7 @@ Create the folder and write `CONJECTURE.md` right away with status **Open** (the
 
 Follow the `conjecture-attack` skill. It covers running brute force in the background while you analyse what a failure must look like, using the analysis to predict where failures are, building a fast exact method to reach them, and verifying with independent methods.
 
-Long computations (anything over about 2 minutes) go in the background. You are notified when they finish, so don't poll. Don't run two heavy jobs at once if you plan to quote timings: they compete for CPU, which slows both and makes the timings wrong.
+Long computations (anything over about 2 minutes) go in the background. You are notified when they finish, so don't poll. Don't run two heavy jobs at once if you plan to quote timings: they compete for CPU, which slows both and makes the timings wrong. Use the GPU for batchable searches (see `conjecture-attack`, "GPU searches"). A GPU job and a CPU job can run side by side.
 
 ## Phase 6: Finish
 

@@ -1,6 +1,6 @@
 ---
 name: conjecture-attack
-description: Methods for settling a specific math conjecture or open question by computer and by analysis. Covers reproducing the paper's evidence, background brute-force searches in C, structural reasoning about what a counterexample must look like, asymptotic main-term analysis that predicts where failures occur, fast exact algorithms (sublinear counting, bisection), finding the smallest counterexample, and independent verification. Use it whenever the user wants a stated conjecture tested, disproved, proved or checked for counterexamples ("can you break this conjecture", "is this still true past 10^12", "check this counterexample"), and as the attack phase of conjecture-hunt.
+description: Methods for settling a specific math conjecture or open question by computer and by analysis. Covers reproducing the paper's evidence, background brute-force searches in C and on the GPU (PyTorch), structural reasoning about what a counterexample must look like, asymptotic main-term analysis that predicts where failures occur, fast exact algorithms (sublinear counting, bisection), finding the smallest counterexample, and independent verification. Use it whenever the user wants a stated conjecture tested, disproved, proved or checked for counterexamples ("can you break this conjecture", "is this still true past 10^12", "check this counterexample"), and as the attack phase of conjecture-hunt.
 ---
 
 # Attacking a conjecture
@@ -17,9 +17,20 @@ Log every experiment in `SOLUTION.md` as you go: what you ran, what it printed, 
 
 ## 2. Start a brute-force baseline in the background
 
-- Write it in C with OpenMP. Python is fine below about 10⁸. `assets/code/chunked_walk_omp.c` is a tested skeleton: a parallel segmented sieve with exact per-chunk prefix combining that reports the first x where a running quantity hits a bound. Adapt `STEP()` and `START`.
+- **Use the GPU and the CPU together.** The user has asked for the GPU to be used for brute force, and it is often the faster engine. Before writing a search, ask whether its inner test is the same for every candidate (a modular power, a digit or valuation condition, a polynomial evaluation, a matrix or eigenvalue computation, Monte Carlo sampling). If it is, write a GPU version first or alongside the C one; see "GPU searches" below. Keep C + OpenMP for branching work (backtracking, DFS, SAT) and for sequential running sums, where the GPU is weak. A machine-wide sieve walk can also run on the GPU in chunks while the CPU does something else.
+- Write CPU searches in C with OpenMP. Python is fine below about 10⁸. `assets/code/chunked_walk_omp.c` is a tested skeleton: a parallel segmented sieve with exact per-chunk prefix combining that reports the first x where a running quantity hits a bound. Adapt `STEP()` and `START`.
 - Time it on 10⁹ or 10¹⁰ first, extrapolate, and launch the big run with `run_in_background`. Keep chunks cache-sized (2²²–2²⁴ numbers per thread). Huge chunks make it memory-bound.
 - Record exact outputs at checkpoints. They become the calibration data for step 3 and the cross-check data for step 6.
+
+### GPU searches
+
+- There are two routes, and neither needs nvcc or Visual C++. Check `nvidia-smi` first for another process using the GPU.
+  - **CUDA C kernels via CuPy** (`cupy.RawKernel`, compiled at runtime by NVRTC; installed with `python -m pip install "cupy-cuda12x[ctk]"`). This is the default for exact number-theoretic scans: a kernel can branch and loop per candidate, and can do 64-bit modular arithmetic. `assets/code/cuda_kernel_scan.py` is a tested skeleton. It uses Montgomery multiplication with `__umul64hi`, so odd moduli can go up to 2⁶³; NVRTC on Windows rejects `unsigned __int128` `%`. It does Fermat plus deterministic Miller–Rabin and appends hits with `atomicAdd`. It found the known 5597 base-2 pseudoprimes below 10⁹ in 4.7 s, 4× faster than the PyTorch version, and 14884 below 10¹⁰ in 49 s. Adapt the predicate block in the kernel.
+  - **PyTorch tensors** (`torch.cuda.is_available()`): quickest to write for uniform elementwise work, linear algebra, eigenvalues and Monte Carlo.
+- `assets/code/gpu_batch_scan.py` is the PyTorch skeleton. It runs exact int64 tests on chunks of 2²⁴ integers, sieves primes on the GPU, keeps only the hits and cross-checks a sample of them on the CPU with sympy. Its example, base-2 pseudoprimes, reproduces the known count 5597 below 10⁹ in 20 s on an RTX 5060 Laptop GPU. Adapt `predicate()`.
+- Exactness: in PyTorch use int64 only, and keep every product below 2⁶³, so moduli stay below 2³¹; past that, use the CuPy kernel. Don't claim anything computed in float32. Laptop GPUs have little FP64 throughput, so use float64 for prediction work, not for decisive checks.
+- Measure the GPU and the C version on the same range before the big run, launch whichever is faster, and give both timings in `SOLUTION.md`. If you choose the CPU, say why in one line (for example "branching DFS, no GPU version").
+- In each folder's program table, mark GPU programs "Python (PyTorch, CUDA)" or "Python + CUDA C (CuPy)", so the write-up shows what ran where.
 
 ## 3. Ask what a failure must look like
 
@@ -66,6 +77,7 @@ Say plainly which results have only one implementation behind them.
 - **64-bit overflow** in products near the limits. `pe*p <= v` overflowed once p³ > 2⁶³, around x ≈ 4.4·10¹². Write `pe <= v/p`. Any "total must equal x" check catches this kind of bug, so always have one.
 - **Hand-made numbers are wrong.** A hand-written list of hits had the right count but wrong members. Compute every number that goes into a document.
 - **Contention:** two heavy jobs at once slow each other and corrupt timings. Stop your own extra job (by its task id) if a decisive run is going.
+- **Idle GPU:** a campaign that ran only CPU jobs although its searches were batchable left the GPU idle and cost hours. Write a GPU version of every large batchable search.
 - **Timings:** quote only what you measured. Mark extrapolations as estimates.
 - **Browser and PDFs:** the browser pane can't read PDFs. Use `curl` and `pdftotext`, or the conjecture-hunt skill's `paper_text.py`. Semantic Scholar returns 429 when called too fast; the `citations.py` script retries.
 - **Floating point in exact claims:** counts, valuations and signs must come from integer arithmetic. Use floats only for fitting and prediction.
