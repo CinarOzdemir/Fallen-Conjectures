@@ -1,0 +1,30 @@
+# Conjecture claims (coordination file for parallel campaigns)
+
+Before attacking a target, append ONE line to the table below (and create your folder at once, so the name is reserved).
+Before choosing a target, read this table and `DEAD_ENDS.md` and skip anything already listed.
+Update your own line's status when done: ATTACKING -> DISPROVED / PROVED / PARTIAL / DEAD-END.
+
+| folder | conjecture (paper, number) | source id | agent area | status |
+|---|---|---|---|---|
+| chan-liang/ | Chung, Conjecture 5.2 (gcd of B_1(n)) | (see folder) | earlier session | DISPROVED |
+| zhi-wei-sun/ | Sun, "On a pair of zeta functions", Conjecture 1.2 | arXiv:1204.6689 | earlier session | DISPROVED |
+| zhi-wei-sun-2/ | Sun, "On a pair of zeta functions", Conjecture 1.3 | arXiv:1204.6689 | earlier session | DISPROVED (5 of 8 claims) |
+| jian-ding/ (removed) | Ding–Dong, Antichain generating polynomials of posets, Conjecture C (log-concavity for Peck posets) | arXiv:1905.06692 | polynomials | DEAD-END (already disproved, arXiv:2609.28983) |
+| zhi-wei-sun-3/ | Sun, "On a^n+bn modulo m", Conjecture 1.1 (a^n-n complete mod m for n<=2p_m-3) | arXiv:1312.1166 | sun-nt | DISPROVED |
+| schlosser/ (removed) | Schlosser–Zhou, infinite Borwein product to a real power, Conjecture 20 (G_7^delta sign pattern, 3<delta<=5) | arXiv:2011.10552 | partitions | DEAD-END (already resolved, arXiv:2609.22324) |
+| shaofang-hong/ (removed) | Hong–Qiu, p-adic valuations of Stirling numbers of the first kind, Conjectures 5.1–5.3 (Acta Math. Hungar. 2020) | arXiv:1908.05594 | elementary-nt | DEAD-END (already disproved by Gambini, arXiv:2612.21939, 14 Dec 2026; found independently) |
+| humphries/ | Humphries–Shekatkar–Wong, JTNB 2019, question after Thm 1.3: do L(x;5,1,3), L(x;5,2,4), L(x;5,3,4) eventually change sign? | arXiv:1704.07979 | cpnt | PARTIAL (L(x;5,1,3) changes sign, first at x=147,775,662; other two open) |
+| chao-ping-chen/ | Chen–Choi, Gurland's ratio (Math. Inequal. Appl. 20 (2017) 651–659), Conjecture 1: ln[Γ(1/x)Γ(3/x)/Γ(2/x)²] completely monotonic | DOI:10.7153/mia-20-43 | special-functions | PROVED |
+| zhi-wei-sun-4/ | Sun, "Conjectures involving arithmetical sequences", Conjecture 2.5(ii) (Firoozbakht-type inequality for Proth primes) | arXiv:1208.2683 | sun-nt | DISPROVED (claims (a),(b); claim (c) open) |
+| arpad-baricz/ | Baricz–Ponnusamy, On Turán type inequalities for modified Bessel functions (Proc. AMS 141 (2013) 523–532), closing Conjecture: ν ↦ I_ν(u)K_ν(u) log-convex on (−1,∞) | arXiv:1010.3346 | special-functions | DISPROVED |
+| chen-wang/ | Wang–Krattenthaler, Borwein-type sign patterns, Conj. 11.5 (modulus 7 'Borwein Conjecture', restated as Conj. 1.5 in Berkovich–Dhar, Exp. Math. 2025) and Conj. 11.3 (modulus 4) | arXiv:2201.12415 | partitions | DISPROVED (fails at n=2: d_41=d_43=+1; also n=3; extra mod-4 exception delta=1,n=3) |
+| greg-martin/ | CPNT Problem List #22 (G. Martin; Shanks 1959): log density under GRH+LI of {x: sum_{n<=x} lambda(n)chi(n) > 0} for chi_{-4}, chi_{-3} | arXiv:2407.03530 | cpnt | PARTIAL (numerical, GRH+LI: 1-delta(chi_-4)=4.7e-5; chi_-3 ~1e-38, order of magnitude only) |
+| bolian-liu/ (removed) | Liu–Li, A note on the largest eigenvalue of non-regular graphs (ELA 17 (2008) 54–61), Conjecture 2.12 (degree sequence of λ1-extremal non-regular graphs) | DOI:10.13001/1081-3810.1249 | graphs | DEAD-END (already refuted by Huang–Liu–Yang, arXiv:2411.17371, Thms 3–4) |
+| romeo-mestrovic/ | Meštrović, On a congruence modulo n^3 involving two consecutive sums of powers (J. Integer Seq. 17 (2014) 14.8.4), Conjectures 11, 12, 13, 15, 16 (power sums S_k(n) mod n^3/n^4/n^5) | arXiv:1211.4570 | supercongruences | DISPROVED (Conj 11 at n=5 and Wolstenholme primes 16843, 2124679; Conj 12: smallest composite n=246407261=157·1569473 with n^3 \| S_{n-2}(n); Conj 13, 15, 16 open) |
+| zhi-wei-sun-5/ | Sun, "Conjectures involving arithmetical sequences", Conjecture 2.4 (Firoozbakht-type inequality for primes with a given least positive / largest negative primitive root) | arXiv:1208.2683 | sun-nt-2 | DISPROVED (part (ii): a=-3, n=754589; parts (i),(iii) open) |
+| christian-axler/ | Axler, On the arithmetic and geometric means of the first n prime numbers (Mediterr. J. Math. 15 (2018) Art. 93), Conjecture 3.4: log p_n − θ(p_n)/n > 1 + 1/log p_n + 3/log² p_n for n ≥ 264 | arXiv:1609.07934 | prime-bounds | PROVED (all p_n >= 2e10 via BKLNW 2021 Cor. 11.1; rest by computation; n=263 last failure) |
+| zhi-wei-sun-6/ | Sun, "Some new problems in additive combinatorics" (Nanjing Univ. J. Math. Biquarterly 36 (2019)), Conjecture 4.8(ii): (m+n) divides phi(m)sigma(n) for some n < 2m (m > 2) [OEIS A248030] | arXiv:1309.1679 | sun-nt-3 | DISPROVED (smallest counterexample m=488603=699^2+2, least n=1439845 >= 2m; only one for m<=10^7) |
+| sergei-kalmykov/ | Kalmykov–Karp, Log-concavity and Turán-type inequalities for the generalized hypergeometric function (Anal. Math. 43 (2017) 567–580), Conjecture 1 (and coefficient part of Conj. 2) | arXiv:1611.06724 | special-functions-2 | DISPROVED (delta_1<0 at p=1,q=3,a=3,b=1/10 x3, mu=1, alpha=beta=1/10; fails for every mu) |
+| romeo-mestrovic-2/ (removed) | Meštrović, On a congruence modulo n^3 involving two consecutive sums of powers (J. Integer Seq. 17 (2014) 14.8.4), Conjecture 15 (arXiv v1: 2.13): n≡3 (mod 4), n^3 \| S_{(n-1)/2}(n) iff n prime with n \| B_{(n-3)/2} | arXiv:1211.4570 | prime-characterizations | DEAD-END (criterion proved; no composite counterexample in the reachable families, see DEAD_ENDS.md) |
+| (none) | Cohen–Trudgian hypothesis (JNT 170 (2017), p. 16; restated by Munsch–Trudgian, IJNT 2018): 1,052,041 is the largest prime p with no square-full primitive root below p | arXiv:1602.02440 | least-roots | DEAD-END (no exception in (3e6, 1e10)) |
+| anton-kotzig/ | Kotzig 1963, perfect 1-factorization conjecture, smallest open case K₆₄ | Kotzig 1964 (Smolenice proceedings); arXiv:2610.20408 | combinatorial designs | PARTIAL (existence open; proved every P1F of K₆₄ has ≤ 63 automorphisms) |

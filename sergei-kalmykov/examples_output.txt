@@ -1,0 +1,18 @@
+(a) Theorem 3 check: 300 random parameter sets (integer alpha <= beta+1), m <= 8: 0 negative delta_m
+(b) small-shift limit of delta_1(h,h)/(h^2 G(mu)G(mu+1)) versus Phi
+    W1: h=1e-2 -> -1.2467628, h=1e-4 -> -1.3168499, Phi = -1.3175605
+    W2: h=1e-2 -> -0.47980905, h=1e-4 -> -0.52116014, Phi = -0.52157001
+    W3: h=1e-2 -> -0.4571759, h=1e-4 -> -0.45063753, Phi = -0.45054195
+    W1 closed form: Phi = 6*(psi'(c) - 2/c^2) at c = 11/10: psi'(c) = 1.433299151, 2/c^2 = 1.652892562
+(c) W1, alpha=beta=h, h in (0,1] step 0.001: delta_1 < 0 (40-digit mpmath) for grid h in [0.001, 0.238] (238 of 1000 grid points)
+    sign change of delta_1(h,h) at h* = 0.23871233823
+(d) p=1, a=1, b_j=1/10: least q with Phi<0, and Arb certificate of delta_1<0 at alpha=beta=1/10
+    mu= 1: least q with Phi<0 is 4; delta_1(1/10,1/10) < 0 certified for q=4 ((13) holds: True), delta_1 = -0.0377042
+    mu= 2: least q with Phi<0 is 6; delta_1(1/10,1/10) < 0 certified for q=6 ((13) holds: True), delta_1 = -0.000311865
+    mu= 5: least q with Phi<0 is 12; delta_1(1/10,1/10) < 0 certified for q=12 ((13) holds: True), delta_1 = -3.83908e-43
+    mu=10: least q with Phi<0 is 22; delta_1(1/10,1/10) < 0 certified for q=22 ((13) holds: True), delta_1 = -8.15886e-265
+    mu=20: least q with Phi<0 is 42; delta_1(1/10,1/10) < 0 certified for q=42 ((13) holds: True), delta_1 = -1.65583e-1477
+(e) CONJECTURE.md examples, delta_0, delta_1, delta_2:
+    Ex1 p=1,q=3,a=3,b=1/10 x3, mu=1, alpha=1, beta=1/10: ['[38.79604148 +/- 5.34e-10]', '[29.81309862 +/- 2.81e-9]', '[16.85760487 +/- 3.02e-9]']
+    Ex2 p=0,q=1,b=1/2, mu=1, alpha=beta=1/10: ['[0.01071781302 +/- 3.94e-12]', '[0.007309840962 +/- 3.07e-13]', '[0.002524608160 +/- 1.38e-14]']
+    Ex3 p=0,q=3,b=1/10 x3, mu=1, alpha=beta=1/2: ['[0.9517216573 +/- 1.77e-11]', '[0.08872560870 +/- 2.02e-12]', '[0.01927004498 +/- 2.33e-12]']

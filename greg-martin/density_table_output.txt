@@ -1,0 +1,24 @@
+coef_d-4_T1200.json: d=-4 B=0.748849 zeros=1077 (gamma<=1200) sum2|c|=2.2447 var=0.08042 k=0.0664 Vtail=1.106e-04
+   Vtail x0.5: 1-delta  Gil-Pelaez=4.5613e-05  Lugannani-Rice=4.5908e-05
+   Vtail x1.0: 1-delta  Gil-Pelaez=4.7179e-05  Lugannani-Rice=4.7489e-05
+   Vtail x2.0: 1-delta  Gil-Pelaez=5.0411e-05  Lugannani-Rice=5.0750e-05
+coef_d-4.json: d=-4 B=0.748849 zeros=289 (gamma<=400) sum2|c|=1.7506 var=0.08011 k=0.0657 Vtail=3.287e-04
+   Vtail x0.5: 1-delta  Gil-Pelaez=4.0302e-05  Lugannani-Rice=4.0552e-05
+   Vtail x1.0: 1-delta  Gil-Pelaez=4.4706e-05  Lugannani-Rice=4.4994e-05
+   Vtail x2.0: 1-delta  Gil-Pelaez=5.4388e-05  Lugannani-Rice=5.4763e-05
+coef_d-3.json: d=-3 B=1.386383 zeros=271 (gamma<=399) sum2|c|=1.6910 var=0.05364 k=0.1275 Vtail=6.389e-04
+   Vtail x0.5: 1-delta  Gil-Pelaez=9.1038e-15  Lugannani-Rice=5.7307e-43
+   Vtail x1.0: 1-delta  Gil-Pelaez=9.1038e-15  Lugannani-Rice=2.8483e-38
+   Vtail x2.0: 1-delta  Gil-Pelaez=9.1038e-15  Lugannani-Rice=1.6225e-32
+coef_d-7.json: d=-7 B=0.747561 zeros=325 (gamma<=400) sum2|c|=2.2501 var=0.14474 k=0.1628 Vtail=8.145e-04
+   Vtail x0.5: 1-delta  Gil-Pelaez=8.5073e-03  Lugannani-Rice=8.7805e-03
+   Vtail x1.0: 1-delta  Gil-Pelaez=8.7859e-03  Lugannani-Rice=9.0704e-03
+   Vtail x2.0: 1-delta  Gil-Pelaez=9.3450e-03  Lugannani-Rice=9.6520e-03
+coef_d8.json: d=8 B=1.338001 zeros=333 (gamma<=399) sum2|c|=1.7696 var=0.04103 k=0.0625 Vtail=3.131e-04
+   Vtail x0.5: 1-delta  Gil-Pelaez=1.1102e-14  Lugannani-Rice=1.9143e-40
+   Vtail x1.0: 1-delta  Gil-Pelaez=1.1158e-14  Lugannani-Rice=4.7265e-38
+   Vtail x2.0: 1-delta  Gil-Pelaez=1.1158e-14  Lugannani-Rice=1.6293e-34
+coef_d5.json: d=5 B=3.451982 zeros=303 (gamma<=400) sum2|c|=1.8130 var=0.03662 k=0.1117 Vtail=5.591e-04
+   Vtail x0.5: 1-delta  Gil-Pelaez=1.0270e-14  Lugannani-Rice=0.0000e+00
+   Vtail x1.0: 1-delta  Gil-Pelaez=1.0270e-14  Lugannani-Rice=0.0000e+00
+   Vtail x2.0: 1-delta  Gil-Pelaez=1.0270e-14  Lugannani-Rice=0.0000e+00

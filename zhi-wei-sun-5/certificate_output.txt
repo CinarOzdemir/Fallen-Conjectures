@@ -1,0 +1,56 @@
+p = 51459203: prime = True; p-1 = {2: 1, 25729601: 1}
+   ord(-1 mod p) = 2  (p-1 = 51459202);  checks g^((p-1)/r) mod p for r|p-1: {2: 51459202, 25729601: 1}
+   ord(-2 mod p) = 25729601  (p-1 = 51459202);  checks g^((p-1)/r) mod p for r|p-1: {2: 1, 25729601: 4}
+   ord(-3 mod p) = 51459202  (p-1 = 51459202);  checks g^((p-1)/r) mod p for r|p-1: {2: 51459202, 25729601: 9}
+p = 51460433: prime = True; p-1 = {2: 4, 3216277: 1}
+   ord(-1 mod p) = 2  (p-1 = 51460432);  checks g^((p-1)/r) mod p for r|p-1: {2: 1, 3216277: 1}
+   ord(-2 mod p) = 3216277  (p-1 = 51460432);  checks g^((p-1)/r) mod p for r|p-1: {2: 1, 3216277: 65536}
+   ord(-3 mod p) = 51460432  (p-1 = 51460432);  checks g^((p-1)/r) mod p for r|p-1: {2: 51460432, 3216277: 43046721}
+43 primes strictly between p_n and p_(n+1):
+   51459217: largest negative primitive root = -11
+   51459293: largest negative primitive root = -2
+   51459319: largest negative primitive root = -5
+   51459337: largest negative primitive root = -5
+   51459361: largest negative primitive root = -22
+   51459371: largest negative primitive root = -4
+   51459413: largest negative primitive root = -2
+   51459439: largest negative primitive root = -5
+   51459481: largest negative primitive root = -11
+   51459509: largest negative primitive root = -2
+   51459517: largest negative primitive root = -6
+   51459523: largest negative primitive root = -6
+   51459553: largest negative primitive root = -5
+   51459557: largest negative primitive root = -2
+   51459613: largest negative primitive root = -6
+   51459649: largest negative primitive root = -7
+   51459679: largest negative primitive root = -5
+   51459757: largest negative primitive root = -2
+   51459773: largest negative primitive root = -2
+   51459869: largest negative primitive root = -2
+   51459887: largest negative primitive root = -2
+   51459931: largest negative primitive root = -6
+   51459997: largest negative primitive root = -2
+   51460001: largest negative primitive root = -7
+   51460021: largest negative primitive root = -2
+   51460033: largest negative primitive root = -10
+   51460063: largest negative primitive root = -9
+   51460069: largest negative primitive root = -6
+   51460117: largest negative primitive root = -2
+   51460133: largest negative primitive root = -2
+   51460141: largest negative primitive root = -2
+   51460153: largest negative primitive root = -10
+   51460183: largest negative primitive root = -7
+   51460231: largest negative primitive root = -2
+   51460243: largest negative primitive root = -4
+   51460247: largest negative primitive root = -2
+   51460301: largest negative primitive root = -2
+   51460333: largest negative primitive root = -5
+   51460349: largest negative primitive root = -2
+   51460369: largest negative primitive root = -29
+   51460391: largest negative primitive root = -2
+   51460397: largest negative primitive root = -2
+   51460429: largest negative primitive root = -6
+exact: p_(n+1)^n >= p_n^(n+1) is True
+p_n^(1+1/n) = 51460413.905261609519 ; p_(n+1) - p_n^(1+1/n) = 19.0947383904808
+gap = 1230 ; allowed p_n(p_n^(1/n)-1) = 1210.90526160952 ; ratio = 1.015768978
+(n+1)*log(p_n) - n*log(p_(n+1)) = -0.27999535527720313132

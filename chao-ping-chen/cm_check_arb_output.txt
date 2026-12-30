@@ -1,0 +1,16 @@
+x =   0.01: (-1)^n [ln F]^(n)(x) > 0 certified for all n = 0..60 (61/61);  ln F(x) = 52.4689331882723
+x =   0.03: (-1)^n [ln F]^(n)(x) > 0 certified for all n = 0..60 (61/61);  ln F(x) = 17.5862791027012
+x =    0.1: (-1)^n [ln F]^(n)(x) > 0 certified for all n = 0..60 (61/61);  ln F(x) = 5.37909807285049
+x =   0.25: (-1)^n [ln F]^(n)(x) > 0 certified for all n = 0..60 (61/61);  ln F(x) = 2.24374459297111
+x =    0.5: (-1)^n [ln F]^(n)(x) > 0 certified for all n = 0..60 (61/61);  ln F(x) = 1.20397280432594
+x =   0.75: (-1)^n [ln F]^(n)(x) > 0 certified for all n = 0..60 (61/61);  ln F(x) = 0.861546245877013
+x =      1: (-1)^n [ln F]^(n)(x) > 0 certified for all n = 0..60 (61/61);  ln F(x) = 0.693147180559945
+x =    1.5: (-1)^n [ln F]^(n)(x) > 0 certified for all n = 0..60 (61/61);  ln F(x) = 0.529533558628209
+x =      2: (-1)^n [ln F]^(n)(x) > 0 certified for all n = 0..60 (61/61);  ln F(x) = 0.451582705289455
+x =      3: (-1)^n [ln F]^(n)(x) > 0 certified for all n = 0..60 (61/61);  ln F(x) = 0.379120096632720
+x =      5: (-1)^n [ln F]^(n)(x) > 0 certified for all n = 0..60 (61/61);  ln F(x) = 0.328942045096452
+x =     10: (-1)^n [ln F]^(n)(x) > 0 certified for all n = 0..60 (61/61);  ln F(x) = 0.300383001690712
+x =     30: (-1)^n [ln F]^(n)(x) > 0 certified for all n = 0..60 (61/61);  ln F(x) = 0.289346989149761
+x =    100: (-1)^n [ln F]^(n)(x) > 0 certified for all n = 0..60 (61/61);  ln F(x) = 0.287841889287682
+x =   1000: (-1)^n [ln F]^(n)(x) > 0 certified for all n = 0..60 (61/61);  ln F(x) = 0.287683712591112
+ALL CERTIFIED

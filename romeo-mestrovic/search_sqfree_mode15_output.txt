@@ -1,0 +1,6 @@
+900 irregular primes, max 19997
+found 0
+
+real	0m52.469s
+user	0m0.000s
+sys	0m0.031s

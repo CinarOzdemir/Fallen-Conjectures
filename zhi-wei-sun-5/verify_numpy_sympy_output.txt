@@ -1,0 +1,17 @@
+# N = 51500000  primes: 3085615
+a=-1 count=1 first=[3] last=3
+a=-2 count=1154001 first=[5, 7, 13, 23, 29] last=51499997
+   n=13 p_n=103 p_n+1=149 margin(log)=-0.165096 exact_fail=True
+a=-3 count=755165 first=[11, 17, 59, 83, 89] last=51499883
+   n=754589 p_n=51459203 p_n+1=51460433 margin(log)=-0.279995 exact_fail=True
+a=-4 count=262017 first=[19, 67, 139, 163, 211] last=51499963
+a=-5 count=279244 first=[73, 97, 151, 157, 193] last=51499999
+a=-6 count=151987 first=[41, 109, 229, 283, 691] last=51499309
+51459203 prime: True  -1,-2,-3 primitive roots: [False, False, True]
+51460433 prime: True  -1,-2,-3 primitive roots: [False, False, True]
+
+real	3m5.754s
+user	0m0.031s
+sys	0m0.031s
+
+[exited with code 0]

@@ -1,0 +1,44 @@
+==============================================================================
+W1: p=0, q=3, b=(1/10,1/10,1/10)  mu=1, alpha=1/10, beta=1/10
+  p <= q and (13) hold: True  chain = ['1/1000']
+  delta_0 = [0.0623984905954 +/- 1.33e-14]   pos (certified)
+  delta_1 = [-0.00662276027039 +/- 7.15e-16]   NEG (certified)
+  delta_2 = [0.00501711292748 +/- 3.43e-15]   pos (certified)
+  delta_3 = [0.000166837684651 +/- 2.77e-16]   pos (certified)
+  delta_4 = [5.72910436821e-6 +/- 1.16e-18]   pos (certified)
+  delta_5 = [6.71518134463e-8 +/- 7.32e-21]   pos (certified)
+  delta_6 = [4.69879991714e-10 +/- 1.81e-23]   pos (certified)
+  sanity, alpha=1 (Theorem 3 case): ['pos (certified)', 'pos (certified)', 'pos (certified)', 'pos (certified)']
+==============================================================================
+W2: p=1, q=3, a=(3), b=(1/10,1/10,1/10)  mu=1, alpha=1/10, beta=1/10
+  p <= q and (13) hold: True  chain = ['1/3000', '3/100']
+  delta_0 = [2.68988576916 +/- 3.03e-12]   pos (certified)
+  delta_1 = [-0.0655408475589 +/- 1.44e-15]   NEG (certified)
+  delta_2 = [3.33006087441 +/- 1.67e-12]   pos (certified)
+  delta_3 = [0.739597166280 +/- 5.83e-14]   pos (certified)
+  delta_4 = [0.113479448432 +/- 7.94e-14]   pos (certified)
+  delta_5 = [0.00827951221448 +/- 7.51e-16]   pos (certified)
+  delta_6 = [0.000360840543941 +/- 1.72e-16]   pos (certified)
+  sanity, alpha=1 (Theorem 3 case): ['pos (certified)', 'pos (certified)', 'pos (certified)', 'pos (certified)']
+==============================================================================
+W3: p=q=3, a=(10,10,10), b=(1/10,1/10,1/10)  mu=1, alpha=1/100, beta=1/100
+  p <= q and (13) hold: True  chain = ['1/1000000', '1/10000', '1/100', '1']
+  delta_0 = [1.43962591994e+36 +/- 1.66e+24]   pos (certified)
+  delta_1 = [-1.40804807140e+38 +/- 9.51e+25]   NEG (certified)
+  delta_2 = [2.70850491998e+41 +/- 4.17e+29]   pos (certified)
+  delta_3 = [2.28639062339e+43 +/- 3.58e+31]   pos (certified)
+  delta_4 = [1.33463677948e+45 +/- 1.37e+33]   pos (certified)
+  delta_5 = [3.82516676946e+46 +/- 4.88e+34]   pos (certified)
+  delta_6 = [6.61352256071e+47 +/- 4.49e+35]   pos (certified)
+  sanity, alpha=1 (Theorem 3 case): ['pos (certified)', 'pos (certified)', 'pos (certified)', 'pos (certified)']
+==============================================================================
+W4: p=1, q=25, a=(1), b=(1/10)^25, mu=10  mu=10, alpha=1/10, beta=1/10
+  p <= q and (13) hold: True  chain = [1e-25, 2.5e-23]
+  delta_0 = [7.95577576783e-277 +/- 9.12e-290]   pos (certified)
+  delta_1 = [-1.74699036731e-301 +/- 1.50e-313]   NEG (certified)
+  delta_2 = [2.07411195775e-325 +/- 4.43e-337]   pos (certified)
+  delta_3 = [-2.39118309943e-351 +/- 3.47e-363]   NEG (certified)
+  delta_4 = [1.77815223148e-376 +/- 1.84e-388]   pos (certified)
+  delta_5 = [-1.26058246952e-403 +/- 3.59e-415]   NEG (certified)
+  delta_6 = [1.17633417937e-429 +/- 3.22e-441]   pos (certified)
+  sanity, alpha=1 (Theorem 3 case): ['pos (certified)', 'pos (certified)', 'pos (certified)', 'pos (certified)']

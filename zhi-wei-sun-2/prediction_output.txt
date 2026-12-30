@@ -1,0 +1,60 @@
+=== d=-4
+d=-4: 289 zeros up to T=400.0, B_d=-0.7488, Sun's sign -1
+validation on 2385 chunk ends in [4.19e+06, 1e+10]: corr=0.995  rms(P - data)=0.029  rms(data - B)=0.279
+data: worst value of S/sqrt(x) at chunk ends = -0.0899 at x = 9.52107e+08; model there P = -0.1444
+model over x in [1e6, 1e30]: most violating point x = 1e25.7683, P = -0.1008
+no model crossing in this range; closest approach above
+   local closest approach: x = 1e8.9763  P = -0.1324
+   local closest approach: x = 1e18.0218  P = -0.1368
+   local closest approach: x = 1e20.7345  P = -0.1554
+   local closest approach: x = 1e25.7683  P = -0.1008
+   local closest approach: x = 1e28.4538  P = -0.1646
+   local closest approach: x = 1e28.9494  P = -0.1518
+=== d=-7
+d=-7: 325 zeros up to T=400.0, B_d=-1.8048, Sun's sign -1
+validation on 2385 chunk ends in [4.19e+06, 1e+10]: corr=0.991  rms(P - data)=0.034  rms(data - B)=0.257
+data: worst value of S/sqrt(x) at chunk ends = -1.2121 at x = 7.52039e+09; model there P = -1.3116
+model over x in [1e6, 1e30]: most violating point x = 1e12.9159, P = -1.0726
+no model crossing in this range; closest approach above
+   local closest approach: x = 1e6.7664  P = -1.1800
+   local closest approach: x = 1e7.4632  P = -1.1812
+   local closest approach: x = 1e12.9159  P = -1.0726
+   local closest approach: x = 1e21.3983  P = -1.1218
+   local closest approach: x = 1e21.4056  P = -1.1460
+   local closest approach: x = 1e22.6621  P = -1.1688
+=== d=8
+d=8: 333 zeros up to T=400.0, B_d=-1.3380, Sun's sign -1
+validation on 2385 chunk ends in [4.19e+06, 1e+10]: corr=0.990  rms(P - data)=0.027  rms(data - B)=0.193
+data: worst value of S/sqrt(x) at chunk ends = -0.7687 at x = 7.76366e+09; model there P = -0.8550
+model over x in [1e6, 1e30]: most violating point x = 1e22.0588, P = -0.8111
+no model crossing in this range; closest approach above
+   local closest approach: x = 1e7.0586  P = -0.8147
+   local closest approach: x = 1e9.2528  P = -0.8462
+   local closest approach: x = 1e13.7660  P = -0.8403
+   local closest approach: x = 1e17.0917  P = -0.8504
+   local closest approach: x = 1e22.0588  P = -0.8111
+   local closest approach: x = 1e22.0694  P = -0.8525
+=== d=5
+d=5: 303 zeros up to T=400.0, B_d=1.4299, Sun's sign +1
+validation on 2385 chunk ends in [4.19e+06, 1e+10]: corr=0.989  rms(P - data)=0.036  rms(data - B)=0.228
+data: worst value of S/sqrt(x) at chunk ends = 0.7258 at x = 1.66094e+09; model there P = 0.8270
+model over x in [1e6, 1e30]: most violating point x = 1e21.9641, P = 0.7008
+no model crossing in this range; closest approach above
+   local closest approach: x = 1e9.2224  P = 0.8130
+   local closest approach: x = 1e10.8001  P = 0.8452
+   local closest approach: x = 1e13.2699  P = 0.8367
+   local closest approach: x = 1e21.9641  P = 0.7008
+   local closest approach: x = 1e27.2530  P = 0.8368
+   local closest approach: x = 1e29.7206  P = 0.8249
+=== d=-3
+d=-3: 271 zeros up to T=400.0, B_d=0.5743, Sun's sign +1
+validation on 2385 chunk ends in [4.19e+06, 1e+10]: corr=0.991  rms(P - data)=0.035  rms(data - B)=0.256
+data: worst value of S/sqrt(x) at chunk ends = -0.0086 at x = 9.85242e+09; model there P = 0.1121
+model over x in [1e6, 1e30]: most violating point x = 1e22.8247, P = -0.0874
+first model crossing at x ~ 1e12.3742 (P = -0.0009)
+   local closest approach: x = 1e12.3772  P = -0.0248
+   local closest approach: x = 1e12.3840  P = -0.0340
+   local closest approach: x = 1e18.4743  P = 0.0056
+   local closest approach: x = 1e20.8827  P = -0.0007
+   local closest approach: x = 1e22.8247  P = -0.0874
+   local closest approach: x = 1e25.2471  P = 0.0156

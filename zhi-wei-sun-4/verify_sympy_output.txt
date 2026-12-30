@@ -1,0 +1,14 @@
+Proth numbers <= 120000000000: 491024, Proth primes: 42102
+OEIS A080076 b-file: 10000 terms; first 10000 agree with this list: True
+(a) 11 indices n with R > 0.9 (decided exactly): [2, 4, 5, 29, 493, 6236, 9831, 18298, 18727, 19088, 39078]
+(a) n with Pr(n+1) >= Pr(n)^(1+1/n): [2, 4, 5, 9831, 18298, 18727, 39078]
+    n=9831: Pr(n)=4374528001 (Proth cert a=11), Pr(n+1)=4385538049 (cert a=11)
+    n=18298: Pr(n)=17205035009 (Proth cert a=3), Pr(n+1)=17229938689 (cert a=7)
+    n=18727: Pr(n)=18610126849 (Proth cert a=7), Pr(n+1)=18633981953 (cert a=3)
+    n=39078: Pr(n)=99292807169 (Proth cert a=3), Pr(n+1)=99357294593 (cert a=3)
+(b) number of n > 50 with 3*PR(n) >= n*Pr(n): 1166; first ten: [9716, 9717, 9721, 9722, 9723, 9724, 9725, 9726, 9727, 9728]
+    n=9716: Pr(n)=4247584769 (Proth cert a=3), PR(n)=13757877741982, 3*PR(n)=41273633225946, n*Pr(n)=41269533615604
+
+real	0m6.078s
+user	0m0.000s
+sys	0m0.093s

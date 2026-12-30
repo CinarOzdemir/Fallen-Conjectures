@@ -1,0 +1,2 @@
+least positive primitive root 24: [533821, 567631, 672181, 843781, 1035301]
+largest negative primitive root -12: [7841, 16061]

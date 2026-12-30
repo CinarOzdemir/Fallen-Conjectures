@@ -1,0 +1,4 @@
+[1/2, 10] split into 40000 subintervals of width 0.0002375
+certified on 40000 of 40000; failures at indices []
+smallest certified margin I0(a)^2 K0(b)^2 - g(a) >= [5.1179293190202994604602647787518787386e-6 +/- 2.55e-44] on subinterval 39999: [9.9997625, 10.0]
+CERTIFIED: T(u) > 0 for all u in [1/2, 10]

@@ -1,0 +1,12 @@
+prime product bits 9660750
+617 values of m
+progress m = 37
+HIT n=246407261 = 1569473 * 157
+progress m = 1721
+progress m = 3583
+HIT n=564458189 = 106321 * 5309
+progress m = 5669
+progress m = 7829
+progress m = 9739
+progress m = 11897
+done: all 617 values of m <= 12320 checked with primes p < 6700000

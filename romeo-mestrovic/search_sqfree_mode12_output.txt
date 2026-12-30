@@ -1,0 +1,7 @@
+900 irregular primes, max 19997
+found 1
+r=3 n=409407431 = 59*1559*4451
+
+real	1m43.062s
+user	0m0.031s
+sys	0m0.015s

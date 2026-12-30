@@ -1,0 +1,14 @@
+# Knuth random-probe estimates of the exact-DFS tree size (dfs_starter.c, 30000 probes each)
+m=21 probes=30000 est_tree_nodes=3.735e+05 (sd/sqrtN=9.57e+02) est_solutions=3.628e+01 solution_probes=6 mean_depth=6.66 time=13.6s
+m=23 probes=30000 est_tree_nodes=2.677e+06 (sd/sqrtN=7.55e+03) est_solutions=8.256e+01 solution_probes=2 mean_depth=7.40 time=19.6s
+m=25 probes=30000 est_tree_nodes=1.938e+07 (sd/sqrtN=5.72e+04) est_solutions=0.000e+00 solution_probes=0 mean_depth=8.15 time=27.2s
+m=27 probes=30000 est_tree_nodes=1.449e+08 (sd/sqrtN=4.46e+05) est_solutions=7.888e+03 solution_probes=2 mean_depth=8.91 time=36.2s
+m=29 probes=30000 est_tree_nodes=1.230e+09 (sd/sqrtN=3.95e+06) est_solutions=0.000e+00 solution_probes=0 mean_depth=9.66 time=49.3s
+m=31 probes=30000 est_tree_nodes=1.080e+10 (sd/sqrtN=3.64e+07) est_solutions=2.128e+05 solution_probes=1 mean_depth=10.43 time=62.0s
+m=33 probes=30000 est_tree_nodes=9.595e+10 (sd/sqrtN=3.34e+08) est_solutions=0.000e+00 solution_probes=0 mean_depth=11.19 time=79.8s
+m=35 probes=30000 est_tree_nodes=9.522e+11 (sd/sqrtN=3.45e+09) est_solutions=0.000e+00 solution_probes=0 mean_depth=11.95 time=100.9s
+m=39 probes=30000 est_tree_nodes=1.012e+14 (sd/sqrtN=3.92e+11) est_solutions=0.000e+00 solution_probes=0 mean_depth=13.50 time=153.2s
+m=45 probes=30000 est_tree_nodes=1.562e+17 (sd/sqrtN=6.49e+14) est_solutions=0.000e+00 solution_probes=0 mean_depth=15.84 time=265.5s
+m=51 probes=30000 est_tree_nodes=3.438e+20 (sd/sqrtN=1.55e+18) est_solutions=0.000e+00 solution_probes=0 mean_depth=18.19 time=430.6s
+m=57 probes=30000 est_tree_nodes=1.014e+24 (sd/sqrtN=4.91e+21) est_solutions=0.000e+00 solution_probes=0 mean_depth=20.56 time=673.3s
+m=63 probes=30000 est_tree_nodes=3.939e+27 (sd/sqrtN=2.03e+25) est_solutions=0.000e+00 solution_probes=0 mean_depth=22.94 time=1037.8s

@@ -1,0 +1,29 @@
+# exact number of perfect starters in Z_m with missing element 0 (dfs_starter.c; m<=19 unsplit, m>=21 via run_counts.sh, 14-way split; split node totals double-count the top 3 levels)
+m=7 full: nodes=10 perfect_starters=1 COMPLETE time=0.0s
+m=9 full: nodes=22 perfect_starters=0 COMPLETE time=0.0s
+m=11 full: nodes=112 perfect_starters=3 COMPLETE time=0.0s
+m=13 full: nodes=457 perfect_starters=1 COMPLETE time=0.0s
+m=15 full: nodes=1911 perfect_starters=8 COMPLETE time=0.0s
+m=17 full: nodes=11077 perfect_starters=17 COMPLETE time=0.1s
+m=19 full: nodes=63767 perfect_starters=65 COMPLETE time=0.5s
+m=21 perfect_starters=36 dfs_nodes=413253 wall=4s
+m=23 perfect_starters=97 dfs_nodes=2733254 wall=5s
+m=25 perfect_starters=460 dfs_nodes=19471686 wall=20s
+m=27 perfect_starters=900 dfs_nodes=145125103 wall=139s
+m=29 perfect_starters=2105 dfs_nodes=1232876842 wall=1263s
+m=31 perfect_starters=5657 dfs_nodes=10752188329 wall=12105s
+# m=31 per-shard raw output (14-way split, dfs2.exe 31 full 1e18 14 i)
+m=31 split=0/14 full: nodes=765840863 perfect_starters=399 COMPLETE time=12044.8s
+m=31 split=1/14 full: nodes=765325573 perfect_starters=381 COMPLETE time=12038.0s
+m=31 split=2/14 full: nodes=768228349 perfect_starters=391 COMPLETE time=12068.9s
+m=31 split=3/14 full: nodes=767960034 perfect_starters=425 COMPLETE time=12080.1s
+m=31 split=4/14 full: nodes=769829649 perfect_starters=405 COMPLETE time=12090.9s
+m=31 split=5/14 full: nodes=768661430 perfect_starters=387 COMPLETE time=12084.0s
+m=31 split=6/14 full: nodes=769536220 perfect_starters=392 COMPLETE time=12101.2s
+m=31 split=7/14 full: nodes=769542491 perfect_starters=425 COMPLETE time=12093.9s
+m=31 split=8/14 full: nodes=767050391 perfect_starters=404 COMPLETE time=12055.7s
+m=31 split=9/14 full: nodes=768423950 perfect_starters=392 COMPLETE time=12075.0s
+m=31 split=10/14 full: nodes=767101740 perfect_starters=427 COMPLETE time=12060.4s
+m=31 split=11/14 full: nodes=768749156 perfect_starters=417 COMPLETE time=12089.7s
+m=31 split=12/14 full: nodes=768550361 perfect_starters=411 COMPLETE time=12090.7s
+m=31 split=13/14 full: nodes=767388122 perfect_starters=401 COMPLETE time=12069.8s

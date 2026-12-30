@@ -1,0 +1,10 @@
+record m=3 least n=4 ratio=1.333333
+record m=11 least n=21 ratio=1.909091
+record m=227 least n=451 ratio=1.986784
+COUNTEREXAMPLE m=488603 least n=1439845 (2m=977206)
+record m=488603 least n=1439845 ratio=2.946861
+done M=10000000 counterexamples=1
+
+real	100m8.298s
+user	0m0.047s
+sys	0m0.031s

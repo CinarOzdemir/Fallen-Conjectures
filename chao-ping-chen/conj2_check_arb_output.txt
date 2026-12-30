@@ -1,0 +1,10 @@
+x =  0.001: [x^(n-1) L(x)]^(n) > 0 certified for n = 0..40 (41/41)
+x =   0.01: [x^(n-1) L(x)]^(n) > 0 certified for n = 0..40 (41/41)
+x =    0.1: [x^(n-1) L(x)]^(n) > 0 certified for n = 0..40 (41/41)
+x =    0.3: [x^(n-1) L(x)]^(n) > 0 certified for n = 0..40 (41/41)
+x =      1: [x^(n-1) L(x)]^(n) > 0 certified for n = 0..40 (41/41)
+x =      2: [x^(n-1) L(x)]^(n) > 0 certified for n = 0..40 (41/41)
+x =      5: [x^(n-1) L(x)]^(n) > 0 certified for n = 0..40 (41/41)
+x =     20: [x^(n-1) L(x)]^(n) > 0 certified for n = 0..40 (41/41)
+x =    100: [x^(n-1) L(x)]^(n) > 0 certified for n = 0..40 (41/41)
+ALL CERTIFIED

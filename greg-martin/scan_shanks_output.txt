@@ -1,0 +1,3 @@
+# OMP_NUM_THREADS=4 ./scan_shanks 100000000
+d=-4 N=100000000 A(N)=6504 min A=1 at 1 ; min over chunks of (chunk min)/sqrt(x) for x>=1e4: 0.18265 at 4844207 ; chunks with a value <=0 beyond 1e4: 0
+d=-3 N=100000000 A(N)=11135 min A=1 at 1 ; min over chunks of (chunk min)/sqrt(x) for x>=1e4: 0.79928 at 53660413 ; chunks with a value <=0 beyond 1e4: 0

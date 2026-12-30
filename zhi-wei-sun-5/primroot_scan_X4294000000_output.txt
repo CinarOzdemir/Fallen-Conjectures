@@ -1,0 +1,240 @@
+near a=2 n=2 p_n=5 p_n+1=11 ratio=0.970820
+FAIL a=-2 n=13 p_n=103 p_n+1=149 ratio=1.042618
+FAIL a=-3 n=754589 p_n=51459203 p_n+1=51460433 ratio=1.015769
+# X=4294000000 tooBig=0
+# a=2 count=76001555 first? last=4293999971 maxratio=0.970820 at n=2 p_n=5
+# a=3 count=46052156 first? last=4293999979 maxratio=0.958427 at n=5758 p_n=291857
+# a=5 count=28263012 first? last=4293999863 maxratio=0.830376 at n=101613 p_n=11059967
+# a=6 count=11359892 first? last=4293999799 maxratio=0.851340 at n=84296 p_n=23948191
+# a=7 count=13963835 first? last=4293999991 maxratio=0.777368 at n=45406 p_n=9925031
+# a=10 count=4691253 first? last=4293999217 maxratio=0.750632 at n=2841755 p_n=2536453273
+# a=11 count=7569527 first? last=4293999529 maxratio=0.727672 at n=6714607 p_n=3786447311
+# a=12 count=663670 first? last=4293995011 maxratio=0.829055 at n=378677 p_n=2376058483
+# a=13 count=4722673 first? last=4293997441 maxratio=0.857086 at n=666695 p_n=547414129
+# a=14 count=1681116 first? last=4293994741 maxratio=0.689875 at n=311400 p_n=728341921
+# a=15 count=854018 first? last=4293993871 maxratio=0.716252 at n=27414 p_n=113136679
+# a=17 count=2350727 first? last=4293997009 maxratio=0.721262 at n=1433017 p_n=2554111201
+# a=18 count=81898 first? last=4293983101 maxratio=0.532119 at n=9300 p_n=434857669
+# a=19 count=1539718 first? last=4293998881 maxratio=0.756261 at n=571830 p_n=1513468321
+# a=20 count=34030 first? last=4293979603 maxratio=0.550162 at n=31240 p_n=3918300283
+# a=21 count=325536 first? last=4293968711 maxratio=0.591350 at n=43598 p_n=516507703
+# a=22 count=500116 first? last=4293998617 maxratio=0.714001 at n=198722 p_n=1630795871
+# a=23 count=787187 first? last=4293991129 maxratio=0.729620 at n=327966 p_n=1711471129
+# a=24 count=4681 first? last=4293980461 maxratio=0.370761 at n=2093 p_n=1844615221
+# a=26 count=263821 first? last=4293998413 maxratio=0.626061 at n=14225 p_n=196966771
+# a=28 count=30448 first? last=4293776521 maxratio=0.683992 at n=21368 p_n=2966606809
+# a=29 count=448277 first? last=4293999481 maxratio=0.666409 at n=18873 p_n=152336209
+# a=30 count=21188 first? last=4293913831 maxratio=0.486148 at n=1844 p_n=321992581
+# a=31 count=300442 first? last=4293997991 maxratio=0.649155 at n=2567 p_n=27685591
+# a=33 count=69955 first? last=4293850681 maxratio=0.545896 at n=13726 p_n=771249049
+# a=34 count=94432 first? last=4293764161 maxratio=0.548154 at n=49427 p_n=2181393481
+# a=35 count=30924 first? last=4293981121 maxratio=0.554938 at n=812 p_n=95627977
+# a=37 count=153272 first? last=4293997801 maxratio=0.536942 at n=52747 p_n=1397228281
+# a=38 count=53463 first? last=4293980759 maxratio=0.560517 at n=33897 p_n=2654706289
+# a=39 count=31623 first? last=4293586519 maxratio=0.511671 at n=21282 p_n=2844492841
+# a=40 count=630 first? last=4293500821 maxratio=0.319803 at n=610 p_n=4134512491
+# a=41 count=83536 first? last=4293970081 maxratio=0.667302 at n=6647 p_n=302029199
+# a=42 count=2113 first? last=4292360071 maxratio=0.441834 at n=360 p_n=649548241
+# a=43 count=58023 first? last=4293890329 maxratio=0.742370 at n=17418 p_n=1221380161
+# a=44 count=3933 first? last=4293002281 maxratio=0.421790 at n=88 p_n=71694169
+# a=45 count=151 first? last=4221375313 maxratio=0.253665 at n=79 p_n=2326213807
+# a=46 count=20049 first? last=4293951791 maxratio=0.474488 at n=5594 p_n=1123757881
+# a=47 count=34519 first? last=4293975841 maxratio=0.535929 at n=33893 p_n=4209444121
+# a=48 count=5 first? last=4100784871 maxratio=0.002751 at n=4 p_n=2539428211
+# a=50 count=20 first? last=3873482341 maxratio=0.115027 at n=12 p_n=1744951261
+# a=51 count=8611 first? last=4292905681 maxratio=0.450364 at n=3692 p_n=1762450561
+# a=52 count=2065 first? last=4293960049 maxratio=0.419990 at n=25 p_n=25796401
+# a=53 count=21836 first? last=4293877871 maxratio=0.510794 at n=9893 p_n=1890080761
+# a=55 count=3495 first? last=4291939681 maxratio=0.362123 at n=483 p_n=532225801
+# a=56 count=75 first? last=4204961641 maxratio=0.166302 at n=69 p_n=3648816781
+# a=57 count=5058 first? last=4293643201 maxratio=0.470389 at n=927 p_n=710647081
+# a=58 count=6911 first? last=4293128401 maxratio=0.405275 at n=5186 p_n=3191170921
+# a=59 count=11327 first? last=4293906241 maxratio=0.566407 at n=151 p_n=54182209
+# a=60 count=3 first? last=2201381953 maxratio=0.003216 at n=1 p_n=697591
+# a=61 count=8081 first? last=4293674641 maxratio=0.343646 at n=775 p_n=394326241
+# a=62 count=3028 first? last=4291494601 maxratio=0.394992 at n=1305 p_n=1807249921
+# a=63 count=77 first? last=4257426361 maxratio=0.271212 at n=68 p_n=3618322321
+# a=65 count=1141 first? last=4286588951 maxratio=0.326146 at n=1062 p_n=3993680881
+# a=66 count=215 first? last=4271176729 maxratio=0.175500 at n=162 p_n=3335636641
+# a=67 count=4705 first? last=4293521521 maxratio=0.520448 at n=2528 p_n=2248974841
+# a=68 count=384 first? last=4275071641 maxratio=0.235311 at n=375 p_n=4095644281
+# a=69 count=1248 first? last=4284784729 maxratio=0.397798 at n=391 p_n=1191676201
+# a=70 count=91 first? last=4265797537 maxratio=0.141331 at n=28 p_n=1396278841
+# a=71 count=2945 first? last=4292498401 maxratio=0.361694 at n=906 p_n=1335894169
+# a=73 count=2161 first? last=4293161401 maxratio=0.321178 at n=1427 p_n=2869786921
+# a=74 count=889 first? last=4277584609 maxratio=0.288870 at n=710 p_n=3409909801
+# a=75 count=5 first? last=4063667791 maxratio=0.018132 at n=4 p_n=971487871
+# a=76 count=162 first? last=4248809161 maxratio=0.275024 at n=138 p_n=3434150281
+# a=77 count=228 first? last=4292140441 maxratio=0.196527 at n=120 p_n=2318229601
+# a=78 count=79 first? last=4147483321 maxratio=0.186883 at n=46 p_n=2022349561
+# a=79 count=1198 first? last=4292444521 maxratio=0.301177 at n=619 p_n=2256337561
+# a=82 count=455 first? last=4264837201 maxratio=0.258064 at n=363 p_n=3396532441
+# a=83 count=778 first? last=4292701009 maxratio=0.258670 at n=749 p_n=4127194009
+# a=85 count=150 first? last=4263637921 maxratio=0.363074 at n=35 p_n=686362681
+# a=86 count=263 first? last=4243169401 maxratio=0.228564 at n=254 p_n=4046188441
+# a=87 count=188 first? last=4270921561 maxratio=0.248190 at n=155 p_n=3393798409
+# a=88 count=4 first? last=2922016861 maxratio=0.000115 at n=2 p_n=709506841
+# a=89 count=437 first? last=4292370889 maxratio=0.288368 at n=194 p_n=1863314209
+# a=91 count=60 first? last=4165560001 maxratio=0.126885 at n=37 p_n=2373210361
+# a=92 count=33 first? last=4258667449 maxratio=0.168162 at n=16 p_n=1456420681
+# a=93 count=108 first? last=4280328361 maxratio=0.159203 at n=101 p_n=4024397521
+# a=94 count=129 first? last=4293329881 maxratio=0.187256 at n=40 p_n=1250571001
+# a=95 count=69 first? last=4172960401 maxratio=0.160096 at n=51 p_n=3002792521
+# a=97 count=217 first? last=4285040761 maxratio=0.216717 at n=93 p_n=1886000449
+# a=99 count=1 first? last=2648833321 maxratio=0.000000 at n=0 p_n=0
+# a=101 count=143 first? last=4292293009 maxratio=0.219411 at n=77 p_n=2239796329
+# a=102 count=6 first? last=3916983841 maxratio=0.003731 at n=5 p_n=3035849041
+# a=103 count=90 first? last=4224137569 maxratio=0.176682 at n=86 p_n=3941366521
+# a=104 count=1 first? last=338764801 maxratio=0.000000 at n=0 p_n=0
+# a=105 count=1 first? last=578689201 maxratio=0.000000 at n=0 p_n=0
+# a=106 count=30 first? last=4255162921 maxratio=0.133442 at n=18 p_n=1694590921
+# a=107 count=68 first? last=4233835321 maxratio=0.122021 at n=29 p_n=1956265921
+# a=109 count=47 first? last=4262469121 maxratio=0.132086 at n=36 p_n=2943139369
+# a=110 count=2 first? last=4232624761 maxratio=0.000000 at n=1 p_n=1992989041
+# a=111 count=17 first? last=4154796409 maxratio=0.061112 at n=13 p_n=3098061121
+# a=113 count=30 first? last=4158970201 maxratio=0.158212 at n=26 p_n=3001558921
+# a=114 count=2 first? last=3237137401 maxratio=0.000000 at n=1 p_n=2099688361
+# a=115 count=4 first? last=3271066681 maxratio=0.000088 at n=3 p_n=2907087121
+# a=116 count=3 first? last=4085937241 maxratio=0.000002 at n=2 p_n=3672754801
+# a=118 count=11 first? last=3869396521 maxratio=0.013708 at n=10 p_n=3487008001
+# a=119 count=6 first? last=3818811649 maxratio=0.004789 at n=4 p_n=1774732129
+# a=122 count=12 first? last=4269841801 maxratio=0.020777 at n=9 p_n=2926843921
+# a=123 count=5 first? last=4131769489 maxratio=0.000372 at n=4 p_n=3784282441
+# a=124 count=2 first? last=3556894441 maxratio=0.000000 at n=1 p_n=1700298601
+# a=127 count=11 first? last=3403152481 maxratio=0.045263 at n=10 p_n=2522483401
+# a=129 count=4 first? last=3189631201 maxratio=0.000010 at n=3 p_n=3144618409
+# a=130 count=1 first? last=653866921 maxratio=0.000000 at n=0 p_n=0
+# a=131 count=8 first? last=3818907481 maxratio=0.020907 at n=7 p_n=2646603961
+# a=133 count=2 first? last=3781349881 maxratio=0.000000 at n=1 p_n=1908383401
+# a=134 count=1 first? last=4221448729 maxratio=0.000000 at n=0 p_n=0
+# a=137 count=2 first? last=3358244761 maxratio=0.000000 at n=1 p_n=324013369
+# a=139 count=3 first? last=4102312369 maxratio=0.000008 at n=2 p_n=2863276441
+# a=142 count=3 first? last=3516578521 maxratio=0.000021 at n=2 p_n=1838132521
+# a=143 count=1 first? last=3323950921 maxratio=0.000000 at n=0 p_n=0
+# a=145 count=1 first? last=1020004441 maxratio=0.000000 at n=0 p_n=0
+# a=148 count=1 first? last=899978641 maxratio=0.000000 at n=0 p_n=0
+# a=149 count=1 first? last=2015168761 maxratio=0.000000 at n=0 p_n=0
+# a=151 count=3 first? last=2789770201 maxratio=0.000006 at n=2 p_n=2175297721
+# a=155 count=1 first? last=4207181521 maxratio=0.000000 at n=0 p_n=0
+# a=164 count=1 first? last=1685283601 maxratio=0.000000 at n=0 p_n=0
+# a=-1 count=1 last=3 maxratio=0.000000 at n=0 p_n=0
+# a=-2 count=76000707 last=4293999959 maxratio=1.042618 at n=13 p_n=103
+# a=-3 count=49736232 last=4293999929 maxratio=1.015769 at n=754589 p_n=51459203
+# a=-4 count=17269414 last=4293999971 maxratio=0.751156 at n=93 p_n=7603
+# a=-5 count=18379026 last=4293999991 maxratio=0.775860 at n=13676418 p_n=3148252993
+# a=-6 count=10004786 last=4293999641 maxratio=0.876871 at n=11484 p_n=3193237
+# a=-7 count=9199124 last=4293999727 maxratio=0.742504 at n=63901 p_n=22305457
+# a=-9 count=3449731 last=4293995479 maxratio=0.942635 at n=788 p_n=571783
+# a=-10 count=4169629 last=4293999217 maxratio=0.757844 at n=1181 p_n=695701
+# a=-11 count=4258424 last=4293999529 maxratio=0.723082 at n=4062187 p_n=4086425263
+# a=-12 count=110675 last=4293907661 maxratio=0.601221 at n=18539 p_n=655697813
+# a=-13 count=3011612 last=4293997471 maxratio=0.775672 at n=507164 p_n=659338891
+# a=-14 count=1367955 last=4293994741 maxratio=0.758738 at n=884382 p_n=2716264027
+# a=-15 count=834632 last=4293985873 maxratio=0.712363 at n=137942 p_n=645164353
+# a=-17 count=1497439 last=4293997009 maxratio=0.720882 at n=964654 p_n=2706013561
+# a=-18 count=163710 last=4293983101 maxratio=0.573697 at n=77512 p_n=1954437631
+# a=-19 count=1029181 last=4293998881 maxratio=0.678842 at n=49244 p_n=173368729
+# a=-20 count=62995 last=4293948751 maxratio=0.629386 at n=137 p_n=6372073
+# a=-21 count=303113 last=4293997303 maxratio=0.645442 at n=10232 p_n=121496521
+# a=-22 count=416301 last=4293998617 maxratio=0.621403 at n=229655 p_n=2301209929
+# a=-23 count=530979 last=4293991129 maxratio=0.641310 at n=304 p_n=1672441
+# a=-24 count=3965 last=4293980461 maxratio=0.363394 at n=3004 p_n=3207783811
+# a=-25 count=8355 last=4292556647 maxratio=0.467488 at n=2338 p_n=1115367247
+# a=-26 count=228726 last=4293998413 maxratio=0.618796 at n=32449 p_n=549233521
+# a=-28 count=24637 last=4293776521 maxratio=0.591505 at n=4248 p_n=681363409
+# a=-29 count=315089 last=4293999481 maxratio=0.664451 at n=17615 p_n=206902081
+# a=-30 count=14411 last=4293888061 maxratio=0.450046 at n=1601 p_n=396738343
+# a=-31 count=224580 last=4293945121 maxratio=0.592361 at n=4678 p_n=71562241
+# a=-33 count=67386 last=4293861031 maxratio=0.658999 at n=30604 p_n=1866165529
+# a=-34 count=83949 last=4293764161 maxratio=0.511935 at n=60695 p_n=3054656929
+# a=-35 count=29309 last=4293981121 maxratio=0.533852 at n=2964 p_n=387546361
+# a=-36 count=516 last=4292815831 maxratio=0.314283 at n=169 p_n=1306776871
+# a=-37 count=115481 last=4293997801 maxratio=0.561110 at n=54389 p_n=1948540441
+# a=-38 count=47514 last=4293801121 maxratio=0.501865 at n=10001 p_n=832944001
+# a=-39 count=30025 last=4293737407 maxratio=0.615431 at n=1602 p_n=191177407
+# a=-40 count=412 last=4293500821 maxratio=0.268285 at n=341 p_n=3503601781
+# a=-41 count=64735 last=4293970081 maxratio=0.628615 at n=6917 p_n=411830329
+# a=-42 count=2258 last=4287578161 maxratio=0.332777 at n=1791 p_n=3344127601
+# a=-43 count=46958 last=4293890329 maxratio=0.583527 at n=14101 p_n=1221380161
+# a=-44 count=3824 last=4293002281 maxratio=0.416488 at n=87 p_n=71694169
+# a=-45 count=455 last=4288214239 maxratio=0.272141 at n=255 p_n=2296580071
+# a=-46 count=18236 last=4293915649 maxratio=0.427906 at n=17106 p_n=4013776321
+# a=-47 count=28818 last=4293975841 maxratio=0.477927 at n=10641 p_n=1503387601
+# a=-49 count=268 last=4292122151 maxratio=0.265637 at n=263 p_n=4120323551
+# a=-50 count=19 last=3873482341 maxratio=0.115027 at n=12 p_n=1744951261
+# a=-51 count=8275 last=4292905681 maxratio=0.432136 at n=3543 p_n=1762450561
+# a=-52 count=2062 last=4293960049 maxratio=0.419990 at n=25 p_n=25796401
+# a=-53 count=18483 last=4293842401 maxratio=0.435725 at n=220 p_n=46325161
+# a=-55 count=3385 last=4291939681 maxratio=0.352173 at n=470 p_n=532225801
+# a=-56 count=63 last=4204961641 maxratio=0.201126 at n=29 p_n=1709168761
+# a=-57 count=4881 last=4293643201 maxratio=0.402041 at n=1113 p_n=923087881
+# a=-58 count=6400 last=4293128401 maxratio=0.560840 at n=2471 p_n=1568798401
+# a=-59 count=9761 last=4293906241 maxratio=0.490865 at n=132 p_n=54182209
+# a=-60 count=1 last=2201381953 maxratio=0.000000 at n=0 p_n=0
+# a=-61 count=7203 last=4293674641 maxratio=0.476748 at n=616 p_n=353105281
+# a=-62 count=2899 last=4291494601 maxratio=0.382176 at n=1263 p_n=1807249921
+# a=-63 count=72 last=4257426361 maxratio=0.247885 at n=63 p_n=3618322321
+# a=-65 count=1127 last=4284364921 maxratio=0.322112 at n=1049 p_n=3993680881
+# a=-66 count=215 last=4271176729 maxratio=0.181292 at n=167 p_n=3335636641
+# a=-67 count=4220 last=4293521521 maxratio=0.478581 at n=2878 p_n=2918539009
+# a=-68 count=385 last=4275071641 maxratio=0.235958 at n=376 p_n=4095644281
+# a=-69 count=1215 last=4284784729 maxratio=0.389283 at n=305 p_n=928528063
+# a=-70 count=93 last=4265797537 maxratio=0.141331 at n=28 p_n=1396278841
+# a=-71 count=2721 last=4292498401 maxratio=0.381248 at n=1248 p_n=2026185841
+# a=-73 count=2014 last=4293161401 maxratio=0.349298 at n=1209 p_n=2600261689
+# a=-74 count=857 last=4277584609 maxratio=0.267475 at n=170 p_n=855232561
+# a=-76 count=164 last=4248809161 maxratio=0.277180 at n=139 p_n=3434150281
+# a=-77 count=227 last=4292140441 maxratio=0.194738 at n=119 p_n=2318229601
+# a=-78 count=75 last=4147483321 maxratio=0.176727 at n=44 p_n=2022349561
+# a=-79 count=1127 last=4292444521 maxratio=0.360322 at n=891 p_n=3409414009
+# a=-82 count=450 last=4264837201 maxratio=0.254401 at n=358 p_n=3396532441
+# a=-83 count=738 last=4292701009 maxratio=0.218578 at n=451 p_n=2525533201
+# a=-85 count=151 last=4263637921 maxratio=0.376764 at n=36 p_n=686362681
+# a=-86 count=260 last=4243169401 maxratio=0.225745 at n=251 p_n=4046188441
+# a=-87 count=187 last=4270921561 maxratio=0.246473 at n=154 p_n=3393798409
+# a=-88 count=5 last=2922016861 maxratio=0.000206 at n=3 p_n=2264180251
+# a=-89 count=427 last=4292370889 maxratio=0.278950 at n=188 p_n=1863314209
+# a=-91 count=59 last=4165560001 maxratio=0.122362 at n=36 p_n=2373210361
+# a=-92 count=32 last=4258667449 maxratio=0.149417 at n=15 p_n=1456420681
+# a=-93 count=107 last=4280328361 maxratio=0.157448 at n=100 p_n=4024397521
+# a=-94 count=127 last=4293329881 maxratio=0.187256 at n=40 p_n=1250571001
+# a=-95 count=69 last=4172960401 maxratio=0.160096 at n=51 p_n=3002792521
+# a=-97 count=209 last=4285040761 maxratio=0.211502 at n=91 p_n=1886000449
+# a=-99 count=1 last=2648833321 maxratio=0.000000 at n=0 p_n=0
+# a=-101 count=139 last=4292293009 maxratio=0.212880 at n=75 p_n=2239796329
+# a=-102 count=6 last=3916983841 maxratio=0.003731 at n=5 p_n=3035849041
+# a=-103 count=86 last=4224137569 maxratio=0.167366 at n=82 p_n=3941366521
+# a=-104 count=1 last=338764801 maxratio=0.000000 at n=0 p_n=0
+# a=-105 count=1 last=578689201 maxratio=0.000000 at n=0 p_n=0
+# a=-106 count=31 last=4255162921 maxratio=0.133442 at n=18 p_n=1694590921
+# a=-107 count=68 last=4233835321 maxratio=0.122021 at n=29 p_n=1956265921
+# a=-109 count=48 last=4262469121 maxratio=0.136982 at n=37 p_n=2943139369
+# a=-110 count=2 last=4232624761 maxratio=0.000000 at n=1 p_n=1992989041
+# a=-111 count=17 last=4154796409 maxratio=0.061112 at n=13 p_n=3098061121
+# a=-113 count=31 last=4158970201 maxratio=0.167223 at n=27 p_n=3001558921
+# a=-114 count=2 last=3237137401 maxratio=0.000000 at n=1 p_n=2099688361
+# a=-115 count=4 last=3271066681 maxratio=0.000088 at n=3 p_n=2907087121
+# a=-116 count=3 last=4085937241 maxratio=0.000002 at n=2 p_n=3672754801
+# a=-118 count=11 last=3869396521 maxratio=0.013708 at n=10 p_n=3487008001
+# a=-119 count=6 last=3818811649 maxratio=0.004789 at n=4 p_n=1774732129
+# a=-122 count=12 last=4269841801 maxratio=0.020777 at n=9 p_n=2926843921
+# a=-123 count=5 last=4131769489 maxratio=0.000372 at n=4 p_n=3784282441
+# a=-124 count=2 last=3556894441 maxratio=0.000000 at n=1 p_n=1700298601
+# a=-127 count=11 last=3403152481 maxratio=0.045263 at n=10 p_n=2522483401
+# a=-129 count=4 last=3189631201 maxratio=0.000010 at n=3 p_n=3144618409
+# a=-130 count=1 last=653866921 maxratio=0.000000 at n=0 p_n=0
+# a=-131 count=8 last=3818907481 maxratio=0.020907 at n=7 p_n=2646603961
+# a=-133 count=2 last=3781349881 maxratio=0.000000 at n=1 p_n=1908383401
+# a=-134 count=1 last=4221448729 maxratio=0.000000 at n=0 p_n=0
+# a=-137 count=2 last=3358244761 maxratio=0.000000 at n=1 p_n=324013369
+# a=-139 count=3 last=4102312369 maxratio=0.000008 at n=2 p_n=2863276441
+# a=-142 count=3 last=3516578521 maxratio=0.000021 at n=2 p_n=1838132521
+# a=-143 count=1 last=3323950921 maxratio=0.000000 at n=0 p_n=0
+# a=-145 count=1 last=1020004441 maxratio=0.000000 at n=0 p_n=0
+# a=-148 count=1 last=899978641 maxratio=0.000000 at n=0 p_n=0
+# a=-149 count=1 last=2015168761 maxratio=0.000000 at n=0 p_n=0
+# a=-151 count=3 last=2789770201 maxratio=0.000006 at n=2 p_n=2175297721
+# a=-155 count=1 last=4207181521 maxratio=0.000000 at n=0 p_n=0
+# a=-164 count=1 last=1685283601 maxratio=0.000000 at n=0 p_n=0
+# wall time:
+real	7m8.270s

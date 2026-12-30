@@ -1,0 +1,14 @@
+X1 = 2e10, L1 = log X1 = 23.7189981105, pi(X1) = 882206716.0
+C0 = pi(X1) - X1(1+0.024334/L1^3)/L1 = 38999242.4635197
+B1 = 38990468.6315346
+C0 - B1 = 8773.831985
+
+H(L1) pieces: 13-36u-42u^2-72u^3 = 11.40217906 ; -0.024334(1+u+3u^2) = -0.025489689 ; -0.15/(1-5/L1) = -0.19006625 ; Q L^4 (C0-B1)/x = 3.1479298
+lower bound for H(L), all L >= L1 (= H(L1), dropping C0-B1 if positive): 11.18662313   POSITIVE: True
+limit of the lower bound as L -> infinity: 12.78559975
+
+dense grid, L in [L1, 1e8], 20001 points: min H = 11.53279707 at L = 28.679818
+
+identity 1: Q(L)(u^2+2u^3+6u^4+24u^5) - (u+u^2+3u^3) = -72*u**7 - 42*u**6 - 36*u**5 + 13*u**4
+identity 2: d/dt[t/log^2 t + 2t/log^3 t + 6t/log^4 t + 24t/log^5 t] - (1/log^2 t - 120/log^6 t) = 0
+identity 3: d/dt[t/log^5 t] - (1 - 5/log t)/log^5 t = 0

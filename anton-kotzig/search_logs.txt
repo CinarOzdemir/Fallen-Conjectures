@@ -1,0 +1,34 @@
+# exact SA / PT / CP-SAT logs (scratch runs)
+## CP-SAT perfect starters (cpsat_starter.py)
+m=25 status=OPTIMAL time=42.0s
+starter: [(1, 13), (2, 5), (3, 20), (4, 19), (6, 12), (7, 18), (8, 9), (10, 17), (11, 15), (14, 23), (16, 21), (22, 24)]
+non-Hamiltonian shifts: []
+m=27 status=OPTIMAL time=816.0s
+starter: [(1, 21), (2, 3), (4, 18), (5, 13), (6, 23), (7, 25), (8, 19), (9, 12), (10, 15), (11, 17), (14, 26), (16, 20), (22, 24)]
+non-Hamiltonian shifts: []
+## SA m=39 (sa_starter.c, 300 s each)
+m=39 TIMEOUT it=14286848 best=1 T=0.400 failing g: 8(2)
+m=39 TIMEOUT it=14286848 best=2 T=0.400 failing g: 6(2) 8(2)
+m=39 TIMEOUT it=14286848 best=3 T=0.400 failing g: 2(2) 9(2) 17(2)
+m=39 TIMEOUT it=14352384 best=2 T=0.400 failing g: 8(2) 15(2)
+m=39 TIMEOUT it=14352384 best=3 T=0.400 failing g: 12(2) 13(2) 18(2)
+m=39 TIMEOUT it=14352384 best=2 T=0.400 failing g: 14(2) 15(2)
+m=39 TIMEOUT it=14352384 best=3 T=0.400 failing g: 1(2) 15(2) 16(2)
+m=39 TIMEOUT it=14286848 best=2 T=0.400 failing g: 1(2) 15(2)
+m=39 TIMEOUT it=14417920 best=1 T=0.400 failing g: 14(2)
+m=39 TIMEOUT it=14352384 best=1 T=0.400 failing g: 2(2)
+m=39 TIMEOUT it=14352384 best=3 T=0.400 failing g: 1(2) 12(2) 19(2)
+m=39 TIMEOUT it=14352384 best=3 T=0.400 failing g: 5(2) 14(2) 16(2)
+## PT m=35,39 (pt_starter.c)
+m=35 TIMEOUT it=36438528 best=1 swapacc=0.78 costs: 1 1 2 1 4 3 3 6 5 4 14 9
+m=35 TIMEOUT it=36438528 best=1 swapacc=0.79 costs: 1 2 2 1 4 2 4 7 3 6 4 9
+m=39 TIMEOUT it=30408960 best=2 swapacc=0.77 costs: 2 3 2 3 3 7 3 7 10 5 8 13
+m=35 TIMEOUT it=36438528 best=1 swapacc=0.78 costs: 2 1 1 2 3 5 7 3 4 9 11 12
+m=35 TIMEOUT it=36438528 best=1 swapacc=0.78 costs: 1 1 1 3 2 4 5 8 3 5 4 10
+m=39 TIMEOUT it=30408960 best=2 swapacc=0.77 costs: 2 3 3 2 5 3 6 8 5 7 6 7
+m=39 TIMEOUT it=28311552 best=1 swapacc=0.80 costs: 1 3 3 3 4 6 5 8 10 10 4 7 5 9 14 11
+m=39 TIMEOUT it=30408960 best=1 swapacc=0.77 costs: 2 1 3 2 2 2 3 4 5 5 6 6
+m=39 TIMEOUT it=30408960 best=2 swapacc=0.78 costs: 2 2 2 5 4 2 6 8 6 10 11 10
+m=39 TIMEOUT it=28311552 best=1 swapacc=0.80 costs: 1 2 2 3 4 7 4 5 11 2 9 8 9 20 20 9
+m=39 TIMEOUT it=28311552 best=2 swapacc=0.81 costs: 3 3 2 3 2 4 3 7 8 8 12 7 9 14 9 9
+m=39 TIMEOUT it=28311552 best=1 swapacc=0.82 costs: 1 2 2 3 4 7 7 7 6 6 10 7 9 18 9 17

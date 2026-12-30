@@ -1,0 +1,6 @@
+FAIL m=619 a=184 T=9131 missing residues [336]
+checked m=1..620, sign -1: 1 failing pairs (m,a)
+
+real	0m26.576s
+user	0m0.031s
+sys	0m0.031s

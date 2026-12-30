@@ -1,0 +1,10 @@
+# OMP_NUM_THREADS=4 ./scan_mod5 10000000000 chunks_1e10.txt   (wall time 2m39s, measured)
+N=10000000000
+S={1,3}    L(N)=22524 min=-359 at 348980255 max=61937 at 8056582569  last chunk with value<=0 starts 348127233, with value>=0 starts 9999220737
+S={2,4}    L(N)=19164 min=-2 at 112 max=25379 at 9000704739  last chunk with value<=0 starts 1, with value>=0 starts 9999220737
+S={3,4}    L(N)=53592 min=1 at 1 max=56687 at 9545948737  last chunk with value<=0 starts 0, with value>=0 starts 9999220737
+S={1,2}    L(N)=13360 min=-16460 at 2887384550 max=48794 at 7911240990  last chunk with value<=0 starts 9340715009, with value>=0 starts 9999220737
+S={1,4}    L(N)=640184 min=1 at 1 max=648328 at 9993661194  last chunk with value<=0 starts 0, with value>=0 starts 9999220737
+S={0,1,4}  L(N)=268550 min=1 at 1 max=287277 at 9765945001  last chunk with value<=0 starts 0, with value>=0 starts 9999220737
+S={2,3}    L(N)=0 min=-14 at 4577636718 max=15 at 7629394531  last chunk with value<=0 starts 9999220737, with value>=0 starts 9999220737
+S={0,2,3}  L(N)=2 min=-14 at 2034505208 max=14 at 4069010416  last chunk with value<=0 starts 9999220737, with value>=0 starts 9999220737

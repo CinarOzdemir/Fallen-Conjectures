@@ -1,0 +1,22 @@
+                  T(1/x,5/x)  x= 0.01: orders 1..40 certified
+                  T(1/x,5/x)  x=  0.1: orders 1..40 certified
+                  T(1/x,5/x)  x=  0.5: orders 1..40 certified
+                  T(1/x,5/x)  x=    1: orders 1..40 certified
+                  T(1/x,5/x)  x=    3: orders 1..40 certified
+                  T(1/x,5/x)  x=   10: orders 1..40 certified
+                  T(1/x,5/x)  x=  100: orders 1..40 certified
+                T(0.3/x,7/x)  x= 0.01: orders 1..40 certified
+                T(0.3/x,7/x)  x=  0.1: orders 1..40 certified
+                T(0.3/x,7/x)  x=  0.5: orders 1..40 certified
+                T(0.3/x,7/x)  x=    1: orders 1..40 certified
+                T(0.3/x,7/x)  x=    3: orders 1..40 certified
+                T(0.3/x,7/x)  x=   10: orders 1..40 certified
+                T(0.3/x,7/x)  x=  100: orders 1..40 certified
+ G(1/x)G(4/x)/(G(2/x)G(3/x))  x= 0.01: orders 1..40 certified
+ G(1/x)G(4/x)/(G(2/x)G(3/x))  x=  0.1: orders 1..40 certified
+ G(1/x)G(4/x)/(G(2/x)G(3/x))  x=  0.5: orders 1..40 certified
+ G(1/x)G(4/x)/(G(2/x)G(3/x))  x=    1: orders 1..40 certified
+ G(1/x)G(4/x)/(G(2/x)G(3/x))  x=    3: orders 1..40 certified
+ G(1/x)G(4/x)/(G(2/x)G(3/x))  x=   10: orders 1..40 certified
+ G(1/x)G(4/x)/(G(2/x)G(3/x))  x=  100: orders 1..40 certified
+ALL CERTIFIED

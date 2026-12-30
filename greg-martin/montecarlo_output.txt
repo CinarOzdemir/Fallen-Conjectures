@@ -1,0 +1,2 @@
+# python montecarlo_gpu.py coef_d-4_T1200.json 0.0001104 1250 200000
+samples 250000000 hits 11712 1-delta = 4.6848e-05 +- 4.3287783618427957e-07

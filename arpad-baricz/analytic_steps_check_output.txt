@@ -1,0 +1,15 @@
+Step 2 checks
+  u=0.001: I0<=e^(u^2/4) True, K0<=sqrt(pi/2u)e^-u True, I1<=(u/2)e^(u^2/4) True, uK1<1 True; (1+e^-2u)^2/4=0.998003 > R(u)=1.97968e-5 True > u^2 P_-1 P_0=3.51183e-6 True
+  u= 0.01: I0<=e^(u^2/4) True, K0<=sqrt(pi/2u)e^-u True, I1<=(u/2)e^(u^2/4) True, uK1<1 True; (1+e^-2u)^2/4=0.980297 > R(u)=0.000620453 True > u^2 P_-1 P_0=0.000236009 True
+  u=  0.1: I0<=e^(u^2/4) True, K0<=sqrt(pi/2u)e^-u True, I1<=(u/2)e^(u^2/4) True, uK1<1 True; (1+e^-2u)^2/4=0.826945 > R(u)=0.0180207 True > u^2 P_-1 P_0=0.0120029 True
+  u=  0.2: I0<=e^(u^2/4) True, K0<=sqrt(pi/2u)e^-u True, I1<=(u/2)e^(u^2/4) True, uK1<1 True; (1+e^-2u)^2/4=0.697492 > R(u)=0.0468168 True > u^2 P_-1 P_0=0.0339885 True
+  u=  0.3: I0<=e^(u^2/4) True, K0<=sqrt(pi/2u)e^-u True, I1<=(u/2)e^(u^2/4) True, uK1<1 True; (1+e^-2u)^2/4=0.599704 > R(u)=0.0797934 True > u^2 P_-1 P_0=0.0585571 True
+  u=  0.4: I0<=e^(u^2/4) True, K0<=sqrt(pi/2u)e^-u True, I1<=(u/2)e^(u^2/4) True, uK1<1 True; (1+e^-2u)^2/4=0.525139 > R(u)=0.115119 True > u^2 P_-1 P_0=0.0826842 True
+  u=  0.5: I0<=e^(u^2/4) True, K0<=sqrt(pi/2u)e^-u True, I1<=(u/2)e^(u^2/4) True, uK1<1 True; (1+e^-2u)^2/4=0.467774 > R(u)=0.152274 True > u^2 P_-1 P_0=0.104992 True
+  (1+e^-1)^2/4 = [0.46777354 +/- 1.40e-9]   R(1/2) = [0.15227357 +/- 3.90e-9]
+Step 4 checks
+  u=  10: K0 lower bound True, I0 lower bound True, eps=5.27e-10, 2u I0 K0 = 1.00127234238 >= analytic bound 1.00053808541: True, >1: True
+  u=  12: K0 lower bound True, I0 lower bound True, eps=8.70e-12, 2u I0 K0 = 1.00087862785 >= analytic bound 1.00037468803: True, >1: True
+  u=  20: K0 lower bound True, I0 lower bound True, eps=7.38e-19, 2u I0 K0 = 1.00031383601 >= analytic bound 1.00013562012: True, >1: True
+  u=  50: K0 lower bound True, I0 lower bound True, eps=4.00e-45, 2u I0 K0 = 1.00005003382 >= analytic bound 1.00002180469: True, >1: True
+  u= 100: K0 lower bound True, I0 lower bound True, eps=1.04e-88, 2u I0 K0 = 1.00001250211 >= analytic bound 1.00000545996: True, >1: True

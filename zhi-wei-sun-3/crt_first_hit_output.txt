@@ -1,0 +1,18 @@
+m=619 a=184 sign=-1 r=336: ord_m(a) = 618, p_m = 4567, 2p_m-3 = 9131
+smallest n with a^n - n == r (mod m): n = 9141 (n == 489 mod 618)
+sorted smallest five CRT solutions: [(9141, 489), (9157, 505), (9572, 302), (9637, 367), (10900, 394)]
+direct iteration: first hit at n = 9141 (agrees)
+first hit > 2p_m - 3 : True
+
+m=479 a=47 sign=+1 r=90: ord_m(a) = 478, p_m = 3407, 2p_m-3 = 6811
+smallest n with a^n + n == r (mod m): n = 6944 (n == 252 mod 478)
+sorted smallest five CRT solutions: [(6944, 252), (8241, 115), (9247, 165), (10336, 298), (10520, 4)]
+direct iteration: first hit at n = 6944 (agrees)
+first hit > 2p_m - 3 : True
+
+m=479 a=265 sign=+1 r=135: ord_m(a) = 478, p_m = 3407, 2p_m-3 = 6811
+smallest n with a^n + n == r (mod m): n = 6974 (n == 282 mod 478)
+sorted smallest five CRT solutions: [(6974, 282), (7307, 137), (7617, 447), (8415, 289), (9016, 412)]
+direct iteration: first hit at n = 6974 (agrees)
+first hit > 2p_m - 3 : True
+

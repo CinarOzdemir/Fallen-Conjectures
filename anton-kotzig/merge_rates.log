@@ -1,0 +1,8 @@
+# merge_search.c runs, seed 7: ./merge 28 7 90; ./merge 32 7 90; ./merge 64 7 240 (FOUND lines omitted; counts below)
+# FOUND K28 lines: 995; FOUND K32 lines: 38
+K28 pairs=623488 drawn=1794273 cand=39903232 found=995 time=90.0s rate=4.43e+05 cand/s
+pass histogram (number of conditions passed, cumulative >= k): 14:2.49e-05 12:2.5e-05 8:0.000551 4:0.0218 0:1
+K32 pairs=268928 drawn=838401 cand=34422784 found=38 time=90.0s rate=3.82e+05 cand/s
+pass histogram (number of conditions passed, cumulative >= k): 16:1.1e-06 12:7.61e-06 8:0.000346 4:0.017 0:1
+K64 pairs=1536 drawn=6702 cand=50331648 found=0 time=246.7s rate=2.04e+05 cand/s
+pass histogram (number of conditions passed, cumulative >= k): 32:0 28:0 24:0 20:0 16:0 12:1.59e-07 8:2.09e-05 4:0.00363 0:1

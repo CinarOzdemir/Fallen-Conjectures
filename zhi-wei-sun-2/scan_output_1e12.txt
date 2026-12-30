@@ -1,0 +1,19 @@
+CANDIDATE_FAIL d=-8 chunk_start=1 S_before=0 chunk_min=-1712 chunk_max=192
+CANDIDATE_FAIL d=-11 chunk_start=4194305 S_before=-440 chunk_min=-1944 chunk_max=228
+CANDIDATE_FAIL d=28 chunk_start=4194305 S_before=-109 chunk_min=-2952 chunk_max=7
+CANDIDATE_FAIL d=24 chunk_start=8388609 S_before=-283 chunk_min=-968 chunk_max=101
+CANDIDATE_FAIL d=-3 chunk_start=9848225793 S_before=1696 chunk_min=-1088 chunk_max=1861
+N=1000000000000
+d=  -4 S(N)=-1173688  min=-1213434 at 991487638839  max=-1 at 1  S/sqrt(x) at chunk ends (x>=1e6): [-1.35693 at 93646225408, -0.08990 at 952107008]  no failure for x in [2^22+1, N]
+d=  -7 S(N)=-2421731  min=-2458687 at 982288493056  max=-1 at 1  S/sqrt(x) at chunk ends (x>=1e6): [-2.48885 at 198835175424, -1.14477 at 139716460544]  no failure for x in [2^22+1, N]
+d=  -8 S(N)=74992  min=-878035 at 572758533925  max=235790 at 933309178951  S/sqrt(x) at chunk ends (x>=1e6): [-1.15911 at 572249866240, 0.33069 at 5570035712]  FAILS at some x >= threshold (first such chunk printed above)
+d=   8 S(N)=-921196  min=-1585238 at 782344983151  max=-1 at 1  S/sqrt(x) at chunk ends (x>=1e6): [-1.95609 at 12507414528, -0.76873 at 7763656704]  no failure for x in [2^22+1, N]
+d=   5 S(N)=1572624  min=-1 at 1  max=1877349 at 702590546846  S/sqrt(x) at chunk ends (x>=1e6): [0.72576 at 1660944384, 2.23880 at 702596251648]  no failure for x in [2^22+1, N]
+d=  -3 S(N)=452239  min=-1299 at 9853753144  max=877971 at 652222298446  S/sqrt(x) at chunk ends (x>=1e6): [-0.00856 at 9852420096, 1.24207 at 130023424]  FAILS at some x >= threshold (first such chunk printed above)
+d= -11 S(N)=411907  min=-282804 at 148645545518  max=1128688 at 745373528191  S/sqrt(x) at chunk ends (x>=1e6): [-0.82922 at 994050048, 1.46086 at 3401580544]  FAILS at some x >= threshold (first such chunk printed above)
+d=  24 S(N)=-209315  min=-663015 at 336478516225  max=26065 at 67465257331  S/sqrt(x) at chunk ends (x>=1e6): [-1.14930 at 25966936064, 0.09959 at 67465379840]  FAILS at some x >= threshold (first such chunk printed above)
+d=  28 S(N)=-837221  min=-858248 at 999761753815  max=80582 at 230434000477  S/sqrt(x) at chunk ends (x>=1e6): [-1.25154 at 139678711808, 0.16659 at 230435061760]  FAILS at some x >= threshold (first such chunk printed above)
+
+real	203m19.319s
+user	0m0.031s
+sys	0m0.031s

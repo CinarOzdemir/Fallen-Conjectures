@@ -1,0 +1,1 @@
+compared 10000 b-file values, mismatches = 0; largest a(m)/m for 2<m<=10000: 1.986784 at m=227 (a=451)

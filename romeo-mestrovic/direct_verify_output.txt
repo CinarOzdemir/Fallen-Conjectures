@@ -1,0 +1,19 @@
+p=157  S_k(n) mod p^4 = 46438716   v_p = 3
+p=1569473  S_k(n) mod p^3 = 0   v_p >= 3
+
+real	0m26.681s
+user	0m0.016s
+sys	0m0.031s
+p=59  S_k(n) mod p^4 = 3696822   v_p = 3
+p=1559  S_k(n) mod p^4 = 3989943232587   v_p = 3
+p=4451  S_k(n) mod p^4 = 275123303055120   v_p = 3
+
+real	0m58.970s
+user	0m0.031s
+sys	0m0.000s
+p=5309  S_k(n) mod p^4 = 676657241640338   v_p = 3
+p=106321  S_k(n) mod p^3 = 0   v_p >= 3
+
+real	0m55.136s
+user	0m0.000s
+sys	0m0.047s
